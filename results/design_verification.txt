@@ -1,0 +1,6 @@
+rows             : 632,511
+case days        : 143,212 (expected 143,212)
+referent days    : 489,299 (expected 489,299)
+strata (case_id) : 143,212
+stratum size     : min 4, max 5
+columns          : 96

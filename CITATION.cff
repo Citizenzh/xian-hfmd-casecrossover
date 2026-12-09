@@ -61,7 +61,7 @@ keywords:
 license:
   - MIT
   - CC-BY-4.0
-# repository-code: "https://github.com/<user>/xian-hfmd-casecrossover"   # add after creating the repository
+repository-code: "https://github.com/Citizenzh/xian-hfmd-casecrossover"
 # doi: "10.5281/zenodo.XXXXXXX"                                          # add after archiving on Zenodo
 # preferred-citation:                                                    # uncomment once the article is published
 #   type: article

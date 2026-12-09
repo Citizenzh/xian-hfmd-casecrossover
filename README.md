@@ -1,7 +1,7 @@
 # Meteorological drivers of hand, foot and mouth disease in Xi'an, China (2014–2020)
 
 [![Licence: MIT](https://img.shields.io/badge/code%20licence-MIT-blue.svg)](LICENSE)
-[![Licence: CC BY 4.0](https://img.shields.io/badge/data%20licence-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
+[![Licence: CC BY 4.0](https://img.shields.io/badge/data%20licence-CC%20BY%204.0-lightgrey.svg)](DATA_LICENSE.md)
 [![R](https://img.shields.io/badge/R-%E2%89%A5%204.3-276DC3.svg)](https://www.r-project.org/)
 [![Version](https://img.shields.io/badge/version-1.0.0-informational.svg)](CITATION.cff)
 
@@ -12,6 +12,8 @@ Data and analysis code for the manuscript:
 The study links daily confirmed hand, foot and mouth disease (HFMD) cases in Xi'an, Shaanxi Province, China, to six meteorological variables over 2014–2020, using a time-stratified case-crossover design (stratum = calendar year × calendar month × day of week) and single-lag conditional logistic regression with natural cubic spline adjustment.
 
 This repository contains the **intermediate (analysis-ready) datasets** and the **complete analysis code**. It does **not** contain the raw case-level surveillance records, which carry patient identifiers.
+
+**Repository:** <https://github.com/Citizenzh/xian-hfmd-casecrossover> · **Version:** 1.0.0
 
 ---
 
@@ -34,7 +36,7 @@ xian-hfmd-casecrossover/
 │                                 archived original scripts
 ├── CITATION.cff                  machine-readable citation metadata
 ├── LICENSE                       MIT — applies to code/
-├── LICENSE-DATA                  CC BY 4.0 — applies to data/ and results/
+├── DATA_LICENSE.md               CC BY 4.0 — applies to data/ and results/
 │
 ├── data/                         intermediate datasets (de-identified aggregates)
 │   ├── Xian_HFMD_daily_2014_2020.csv                    daily panel, 2,557 days
@@ -100,8 +102,14 @@ All datasets are aggregated to the **day** level and contain **no patient identi
 
 Requires R ≥ 4.3 with `survival` and `splines`, both of which ship with R. No other package is needed for the pipeline.
 
+```bash
+git clone https://github.com/Citizenzh/xian-hfmd-casecrossover.git
+cd xian-hfmd-casecrossover
+```
+
+Then, from the repository root:
+
 ```r
-# from the repository root
 source("code/run_all.R")
 ```
 
@@ -179,7 +187,7 @@ If you use these data or this code, please cite the article and this repository.
              Akmujiang, Erfan and Li, Rui and Liu, Kun},
   journal = {PeerJ},
   year    = {2026},
-  note    = {Data and code: https://github.com/<user>/xian-hfmd-casecrossover}
+  note    = {Data and code: https://github.com/Citizenzh/xian-hfmd-casecrossover}
 }
 ```
 
@@ -188,7 +196,7 @@ If you use these data or this code, please cite the article and this repository.
 ## Licence
 
 * **Code** (`code/`): [MIT](LICENSE).
-* **Data and results** (`data/`, `results/`): [CC BY 4.0](LICENSE-DATA).
+* **Data and results** (`data/`, `results/`): [CC BY 4.0](DATA_LICENSE.md).
 
 The CC BY 4.0 licence covers the aggregated, de-identified datasets in this repository. It does not grant access to the underlying case-level surveillance records.
 

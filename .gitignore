@@ -1,0 +1,28 @@
+# ---- R ---------------------------------------------------------------------
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+.Rcheck/
+renv/library/
+
+# ---- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- Editors and operating systems -----------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Local scratch ---------------------------------------------------------
+# results/ is version-controlled on purpose: it holds the estimates reported in
+# the manuscript. Only genuinely temporary files are ignored.
+design.csv
+*.log

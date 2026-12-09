@@ -1,0 +1,20 @@
+# Line endings ---------------------------------------------------------------
+# Store text files with LF in the repository so that a checkout is identical on
+# Windows, macOS and Linux, and so that diffs stay clean when the pipeline is
+# re-run on a different platform.
+* text=auto eol=lf
+
+# Exception: the five archived original scripts must stay byte-identical to the
+# authors' working files, which use Windows CRLF. Pinning CRLF here means a
+# fresh clone reproduces the original bytes on every platform, and the SHA-256
+# values in code/original_scripts/manifest_original_scripts.csv verify.
+code/original_scripts/*.R text eol=crlf
+
+# Binary files ---------------------------------------------------------------
+*.rds  binary
+*.RData binary
+*.xlsx binary
+*.png  binary
+*.tif  binary
+*.tiff binary
+*.pdf  binary

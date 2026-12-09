@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the article below and this repository."
+title: >-
+  Data and code for: Nonlinear lag effects of short-term exposure to
+  meteorological factors on HFMD in Xi'an, Northwestern China:
+  a time-stratified case-crossover analysis
+type: software
+version: 1.0.0
+date-released: "2026-12-09"
+abstract: >-
+  Intermediate (analysis-ready) datasets and complete analysis code for a
+  time-stratified case-crossover study of hand, foot and mouth disease (HFMD)
+  and daily meteorological conditions in Xi'an, Shaanxi, China, 2014-2020. The
+  repository contains the daily city-level panel of confirmed cases and six
+  meteorological variables, daily counts by district and by sex, age,
+  population classification and case classification, the statutory public
+  holiday calendar, the expanded case-crossover design (632,511 rows), a
+  documented R pipeline that rebuilds the design and re-estimates the
+  single-lag conditional logistic models, and the resulting estimates. Raw
+  case-level surveillance data are not included because they contain patient
+  identifiers.
+authors:
+  - family-names: Zhou
+    given-names: Haiyan
+  - family-names: Bai
+    given-names: Yao
+  - family-names: Zhu
+    given-names: Yiliang
+  - family-names: Wang
+    given-names: Jiayi
+  - family-names: Du
+    given-names: Junze
+  - family-names: Tan
+    given-names: Hongxia
+  - family-names: Yuan
+    given-names: Xiaojie
+  - family-names: Zheng
+    given-names: Guzhengyue
+  - name: "Erfan Akmujiang"
+  - family-names: Li
+    given-names: Rui
+  - family-names: Liu
+    given-names: Kun
+    email: liukun5959@fmmu.edu.cn
+    affiliation: "Department of Epidemiology, School of Public Health, The Fourth Military Medical University, Xi'an, Shaanxi, China"
+contact:
+  - family-names: Liu
+    given-names: Kun
+    email: liukun5959@fmmu.edu.cn
+    affiliation: "Department of Epidemiology, School of Public Health, The Fourth Military Medical University, Xi'an, Shaanxi, China"
+keywords:
+  - hand, foot and mouth disease
+  - HFMD
+  - case-crossover
+  - meteorological factors
+  - distributed lag
+  - conditional logistic regression
+  - Xi'an
+  - China
+  - epidemiology
+license:
+  - MIT
+  - CC-BY-4.0
+# repository-code: "https://github.com/<user>/xian-hfmd-casecrossover"   # add after creating the repository
+# doi: "10.5281/zenodo.XXXXXXX"                                          # add after archiving on Zenodo
+# preferred-citation:                                                    # uncomment once the article is published
+#   type: article
+#   title: >-
+#     Nonlinear lag effects of short-term exposure to meteorological factors
+#     on HFMD in Xi'an, Northwestern China: a time-stratified case-crossover
+#     analysis
+#   authors:
+#     - family-names: Zhou
+#       given-names: Haiyan
+#     - family-names: Liu
+#       given-names: Kun
+#   journal: PeerJ

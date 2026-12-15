@@ -6,7 +6,7 @@ title: >-
   a time-stratified case-crossover analysis
 type: software
 version: 1.0.0
-date-released: "2026-12-09"
+date-released: "2026-12-15"
 abstract: >-
   Intermediate (analysis-ready) datasets and complete analysis code for a
   time-stratified case-crossover study of hand, foot and mouth disease (HFMD)
@@ -20,12 +20,12 @@ abstract: >-
   case-level surveillance data are not included because they contain patient
   identifiers.
 authors:
-  - family-names: Zhou
-    given-names: Haiyan
-  - family-names: Bai
-    given-names: Yao
   - family-names: Zhu
     given-names: Yiliang
+  - family-names: Bai
+    given-names: Yao
+  - family-names: Zhou
+    given-names: Haiyan
   - family-names: Wang
     given-names: Jiayi
   - family-names: Du
@@ -63,15 +63,5 @@ license:
   - CC-BY-4.0
 repository-code: "https://github.com/Citizenzh/xian-hfmd-casecrossover"
 # doi: "10.5281/zenodo.XXXXXXX"                                          # add after archiving on Zenodo
-# preferred-citation:                                                    # uncomment once the article is published
-#   type: article
-#   title: >-
-#     Nonlinear lag effects of short-term exposure to meteorological factors
-#     on HFMD in Xi'an, Northwestern China: a time-stratified case-crossover
-#     analysis
-#   authors:
-#     - family-names: Zhou
-#       given-names: Haiyan
-#     - family-names: Liu
-#       given-names: Kun
-#   journal: PeerJ
+# preferred-citation: add the full article citation here once the manuscript
+# is published (title, complete author list, year, DOI).

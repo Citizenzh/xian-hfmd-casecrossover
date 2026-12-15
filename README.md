@@ -22,7 +22,7 @@ This repository contains the **intermediate (analysis-ready) datasets** and the 
 1. **Inspect every number** reported in the manuscript from small, human-readable CSV files — no raw data required.
 2. **Rebuild the analysis dataset** (632,511 rows: 143,212 case days + 489,299 referent days) from the daily panel in about one minute.
 3. **Re-estimate the 90 single-lag models** underlying Fig. 2 and Fig. 3 of the manuscript.
-4. **Verify the data against the publication**: the pipeline reproduces Table 1, Table 2 and Table S1 exactly, and the pooled odds ratios to within 0.02.
+4. **Verify the data against the manuscript**: the pipeline reproduces Table 1, Table 2 and Table S1 exactly, and the pooled odds ratios to within 0.02.
 
 ---
 
@@ -92,7 +92,7 @@ All datasets are aggregated to the **day** level and contain **no patient identi
 
 | Data | Reason |
 |---|---|
-| Case-level surveillance extract (143,211 records, 2014–2020) with case ID, sex, age, occupation class, case classification and residential address | Contains patient identifiers; available from the corresponding author on reasonable request |
+| Case-level surveillance extract (143,211 records, 2014–2020) with case ID, sex, age, occupation class, case classification and residential address | Held by the Xi'an Center for Disease Control and Prevention under a data-use agreement that does not permit redistribution; requests should be directed to the Center (see the manuscript's Data availability statement) |
 | Geocoded point locations used for the distribution map (Fig. S1) | Derived from residential addresses |
 | Local `.RData` objects of the authors' working environment | Superseded by `data/Xian_HFMD_casecrossover_design_2014_2020.rds`, which `02_build_casecrossover_dataset.R` rebuilds from the daily panel |
 
@@ -175,21 +175,23 @@ The reproduced odds ratios differ from the published ones by at most 0.02. Direc
 
 ## Citation
 
-If you use these data or this code, please cite the article and this repository. Machine-readable metadata is in [CITATION.cff](CITATION.cff); GitHub renders a **Cite this repository** button from it.
+If you use these data or this code, please cite the associated article and this repository. Machine-readable metadata is in [CITATION.cff](CITATION.cff); GitHub renders a **Cite this repository** button from it.
 
 ```bibtex
-@article{Zhou2026HFMD,
-  title   = {Nonlinear lag effects of short-term exposure to meteorological
-             factors on {HFMD} in {Xi'an}, Northwestern {China}: a
-             time-stratified case-crossover analysis},
-  author  = {Zhou, Haiyan and Bai, Yao and Zhu, Yiliang and Wang, Jiayi and
-             Du, Junze and Tan, Hongxia and Yuan, Xiaojie and Zheng, Guzhengyue and
-             Akmujiang, Erfan and Li, Rui and Liu, Kun},
-  journal = {PeerJ},
-  year    = {2026},
-  note    = {Data and code: https://github.com/Citizenzh/xian-hfmd-casecrossover}
+@misc{Zhu2026HFMD,
+  title        = {Nonlinear lag effects of short-term exposure to meteorological
+                  factors on {HFMD} in {Xi'an}, Northwestern {China}: a
+                  time-stratified case-crossover analysis},
+  author       = {Zhu, Yiliang and Bai, Yao and Zhou, Haiyan and Wang, Jiayi and
+                  Du, Junze and Tan, Hongxia and Yuan, Xiaojie and Zheng, Guzhengyue and
+                  Akmujiang, Erfan and Li, Rui and Liu, Kun},
+  year         = {2026},
+  howpublished = {Data and code repository, version 1.0.0},
+  url          = {https://github.com/Citizenzh/xian-hfmd-casecrossover}
 }
 ```
+
+The entry above cites the repository without any publication venue; add the citation once the article is published.
 
 ---
 

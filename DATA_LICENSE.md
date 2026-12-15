@@ -27,6 +27,6 @@ this repository. It does not grant access to the underlying case-level
 surveillance records, which are not distributed (see README, "Data not
 included").
 
-Suggested attribution: Zhou H, Bai Y, Zhu Y, et al. (2026) Data and code for
+Suggested attribution: Zhu Y, Bai Y, Zhou H, et al. (2026) Data and code for
 "Nonlinear lag effects of short-term exposure to meteorological factors on HFMD
 in Xi'an, Northwestern China: a time-stratified case-crossover analysis".

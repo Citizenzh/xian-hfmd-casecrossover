@@ -5,17 +5,19 @@ build_intermediate_data.py
 ==========================
 Derive the intermediate (analysis-ready) datasets used in:
 
-    Zhou H, Bai Y, Zhu Y, et al. Nonlinear lag effects of short-term exposure to
+    Zhu Y, Bai Y, Zhou H, et al. Nonlinear lag effects of short-term exposure to
     meteorological factors on HFMD in Xi'an, Northwestern China: a time-stratified
-    case-crossover analysis. (submitted to PeerJ)
+    case-crossover analysis.
 
 This script is provided for provenance: it documents exactly how every file in
 data/ was derived from the source surveillance extracts. The source extracts
-contain patient-level identifiers (case ID, residential address, geocodes) and
-are therefore NOT distributed; they are available from the corresponding author
-upon reasonable request under the data-sharing conditions stated in the
-manuscript. Consequently this script cannot be re-run without those files, but
-every transformation is explicit and auditable.
+contain record-level identifiers and are subject to a data-use agreement that
+does not permit redistribution; they are therefore NOT distributed. Requests for
+access should be directed to the Xi'an Center for Disease Control and Prevention
+(Division II of Infectious Disease Prevention and Control, 599 Xiying Road, Yanta
+District, Xi'an 710061, Shaanxi, China) under its data-sharing policy.
+Consequently this script cannot be re-run without those files, but every
+transformation is explicit and auditable.
 
 Inputs (not distributed)
 ------------------------

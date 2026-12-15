@@ -2,9 +2,9 @@
 # 02_build_casecrossover_dataset.R
 #
 # Build the time-stratified case-crossover design used in
-#   Zhou H, Bai Y, Zhu Y, et al. Nonlinear lag effects of short-term exposure to
+#   Zhu Y, Bai Y, Zhou H, et al. Nonlinear lag effects of short-term exposure to
 #   meteorological factors on HFMD in Xi'an, Northwestern China: a time-stratified
-#   case-crossover analysis (submitted to PeerJ).
+#   case-crossover analysis.
 #
 # Design (manuscript, Statistical analysis):
 #   Each case day is matched to all other days in the same stratum defined by
